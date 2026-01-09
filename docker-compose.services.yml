@@ -1,0 +1,26 @@
+version: "3.8"
+
+services:
+
+  backend-service:
+    build:
+      context: backend
+      dockerfile: Dockerfile
+    environment:
+      ENV: ${ENV}
+    ports:
+      - '8080:3000'
+    networks:
+      - network
+    volumes:
+      - ./backend/src:/usr/src/app/src
+      - ./log:/usr/src/app/log
+
+  ####################################
+  ## Service Name: Admin API        ##
+  ####################################
+
+
+networks:
+  network:
+    driver: bridge

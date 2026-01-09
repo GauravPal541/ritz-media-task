@@ -1,0 +1,27 @@
+# Node modules
+node_modules/
+backend/node_modules/
+blog-frontend/node_modules/
+
+# Package lock (if you don't want to track it)
+package-lock.json
+backend/package-lock.json
+blog-frontend/package-lock.json
+
+# Logs & runtime data
+log/
+logs/
+data/
+
+# Environment files
+.env
+.env.*
+
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
+
+# Build outputs
+dist/
+build/
