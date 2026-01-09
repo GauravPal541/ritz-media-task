@@ -2,6 +2,14 @@ Run commands in root folder
 
 Backend
 
+add .env in root folder
+
+ENV=dev
+MYSQL_DATABASE='blog'
+MYSQL_ROOT_PASSWORD='test@123'
+MYSQL_USER='gaurav'
+MYSQL_PASSWORD='test@123'
+
 - docker compose -f docker-compose.db.yml up -d  -------- // it will create rdbms(database) container and start the adminer.
 - docker compose -f docker-compose.services.yml up -d.  -------  // will start the backend service.
 
