@@ -1,0 +1,12 @@
+Run commands in root folder
+
+Backend
+
+- docker compose -f docker-compose.db.yml up -d  -------- // it will create rdbms(database) container and start the adminer.
+- docker compose -f docker-compose.services.yml up -d.  -------  // will start the backend service.
+
+frontend
+
+- cd blog-frontend
+- npm i 
+- npm run dev

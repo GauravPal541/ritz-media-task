@@ -1,0 +1,7 @@
+ Improvements -
+
+1. In Header Hamburger Menu Icon should be on left side for better user experience and logo should be in center.
+2. The Advantages Section on homepage does not look good when in mobile View. Can convert it to Card View.
+3. In Contact Us Form, Message input is normal input, it can be a text box which will allow user to enter more content.
+4. After submitting the Contact Us form, it took longer time (4 to 5 sec) to respond should be between (1-2 second).
+5. Contact Us form can have additional details such as Email, Phone No for direct customer queries.
